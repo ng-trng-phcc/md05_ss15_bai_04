@@ -1,0 +1,78 @@
+{
+  "status": "success",
+  "data": {
+    "activeTargets": [
+      {
+        "discoveredLabels": {
+          "__address__": "backend-01:8080",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "15s",
+          "__scrape_timeout__": "10s",
+          "job": "microservices"
+        },
+        "labels": {
+          "instance": "backend-01:8080",
+          "job": "microservices"
+        },
+        "scrapePool": "microservices",
+        "scrapeUrl": "http://backend-01:8080/metrics",
+        "globalUrl": "http://backend-01:8080/metrics",
+        "lastError": "",
+        "lastScrape": "2026-12-26T19:45:12.173575138Z",
+        "lastScrapeDuration": 0.010651021,
+        "health": "up",
+        "scrapeInterval": "15s",
+        "scrapeTimeout": "10s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "backend-02:8080",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "15s",
+          "__scrape_timeout__": "10s",
+          "job": "microservices"
+        },
+        "labels": {
+          "instance": "backend-02:8080",
+          "job": "microservices"
+        },
+        "scrapePool": "microservices",
+        "scrapeUrl": "http://backend-02:8080/metrics",
+        "globalUrl": "http://backend-02:8080/metrics",
+        "lastError": "",
+        "lastScrape": "2026-12-26T19:45:08.595032592Z",
+        "lastScrapeDuration": 0.007621608,
+        "health": "up",
+        "scrapeInterval": "15s",
+        "scrapeTimeout": "10s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "localhost:9090",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "15s",
+          "__scrape_timeout__": "10s",
+          "job": "prometheus"
+        },
+        "labels": {
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "scrapePool": "prometheus",
+        "scrapeUrl": "http://localhost:9090/metrics",
+        "globalUrl": "http://0f37ac7fa356:9090/metrics",
+        "lastError": "",
+        "lastScrape": "0001-01-01T00:00:00Z",
+        "lastScrapeDuration": 0,
+        "health": "unknown",
+        "scrapeInterval": "15s",
+        "scrapeTimeout": "10s"
+      }
+    ],
+    "droppedTargets": [],
+    "droppedTargetCounts": null
+  }
+}

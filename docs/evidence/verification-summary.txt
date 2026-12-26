@@ -1,0 +1,9 @@
+Initial targets: 2 healthy, env=production
+Third backend running but initially undiscovered: verified
+Addition: 3 healthy; discovery 1.506s; first UP 4.517s
+Removal: 2 healthy; removed backend still running; historical sample retained
+Label update: region=lab on backend-03 only; query succeeded
+Final restored targets: 2 healthy
+Container, process start, volume, configuration checksum and reload timestamp: unchanged
+Prometheus reloads or restarts during dynamic window: 0
+Overall dynamic verification: PASS

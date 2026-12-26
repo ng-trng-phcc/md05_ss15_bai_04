@@ -1,0 +1,11 @@
+[
+  {
+    "targets": [
+      "backend-01:8080",
+      "backend-02:8080"
+    ],
+    "labels": {
+      "env": "production"
+    }
+  }
+]

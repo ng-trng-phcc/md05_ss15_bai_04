@@ -1,0 +1,107 @@
+{
+  "update": {
+    "before_update_unix": 1798314333.830081,
+    "after_update_unix": 1798314333.871914,
+    "update": {
+      "updated_at": "2026-12-26T19:45:33.867079+00:00",
+      "targets": [
+        {
+          "targets": [
+            "backend-01:8080",
+            "backend-03:8080"
+          ],
+          "labels": {
+            "env": "production"
+          }
+        }
+      ]
+    }
+  },
+  "observed_unix": 1798314335.8793573,
+  "removal_latency_seconds": 2.007443428039551,
+  "removed_backend_still_running": true,
+  "targets": {
+    "status": "success",
+    "data": {
+      "activeTargets": [
+        {
+          "discoveredLabels": {
+            "__address__": "backend-03:8080",
+            "__meta_filepath": "/etc/prometheus/targets.json",
+            "__metrics_path__": "/metrics",
+            "__scheme__": "http",
+            "__scrape_interval__": "15s",
+            "__scrape_timeout__": "10s",
+            "env": "production",
+            "job": "microservices"
+          },
+          "labels": {
+            "env": "production",
+            "instance": "backend-03:8080",
+            "job": "microservices"
+          },
+          "scrapePool": "microservices",
+          "scrapeUrl": "http://backend-03:8080/metrics",
+          "globalUrl": "http://backend-03:8080/metrics",
+          "lastError": "",
+          "lastScrape": "2026-12-26T19:45:33.394585331Z",
+          "lastScrapeDuration": 0.001684143,
+          "health": "up",
+          "scrapeInterval": "15s",
+          "scrapeTimeout": "10s"
+        },
+        {
+          "discoveredLabels": {
+            "__address__": "backend-01:8080",
+            "__meta_filepath": "/etc/prometheus/targets.json",
+            "__metrics_path__": "/metrics",
+            "__scheme__": "http",
+            "__scrape_interval__": "15s",
+            "__scrape_timeout__": "10s",
+            "env": "production",
+            "job": "microservices"
+          },
+          "labels": {
+            "env": "production",
+            "instance": "backend-01:8080",
+            "job": "microservices"
+          },
+          "scrapePool": "microservices",
+          "scrapeUrl": "http://backend-01:8080/metrics",
+          "globalUrl": "http://backend-01:8080/metrics",
+          "lastError": "",
+          "lastScrape": "2026-12-26T19:45:35.325038009Z",
+          "lastScrapeDuration": 0.001615431,
+          "health": "up",
+          "scrapeInterval": "15s",
+          "scrapeTimeout": "10s"
+        },
+        {
+          "discoveredLabels": {
+            "__address__": "localhost:9090",
+            "__metrics_path__": "/metrics",
+            "__scheme__": "http",
+            "__scrape_interval__": "15s",
+            "__scrape_timeout__": "10s",
+            "job": "prometheus"
+          },
+          "labels": {
+            "instance": "localhost:9090",
+            "job": "prometheus"
+          },
+          "scrapePool": "prometheus",
+          "scrapeUrl": "http://localhost:9090/metrics",
+          "globalUrl": "http://0f37ac7fa356:9090/metrics",
+          "lastError": "",
+          "lastScrape": "2026-12-26T19:45:34.235753303Z",
+          "lastScrapeDuration": 0.003254791,
+          "health": "up",
+          "scrapeInterval": "15s",
+          "scrapeTimeout": "10s"
+        }
+      ],
+      "droppedTargets": [],
+      "droppedTargetCounts": null
+    }
+  }
+}

@@ -1,0 +1,12 @@
+Workstation preflight: inspected Docker Engine/Compose, running containers, networks, images, host memory/disk/port availability, prior SS15 repositories via git status/log and GitHub account/repository availability. Used DOCKER_HOST=unix:///run/user/1000/docker.sock.
+Created independent lab with DNS-based backend identities. Started with executable static baseline: docker compose -p rikkei-ss15-bai04 config -q; docker compose -p rikkei-ss15-bai04 up -d; promtool check config; polled /api/v1/targets until two targets UP.
+Installed final file_sd configuration, validated with promtool and python3 -m json.tool, then sent exactly one initial POST /-/reload.
+Ran ./scripts/verify-service-discovery.sh: captured initial target/identity state, started backend-03 with --profile extra --no-deps, checked its metrics and absence from target inventory, atomically added it, removed backend-02, queried history, changed backend-03 label, restored initial inventory, verified identity/reload/checksum equality and stopped backend-03.
+Ran duplicate-add negative validation and verified the active inventory checksum remained unchanged. Ran promtool check service-discovery against the final inventory.
+
+Stopped the isolated stack preserving the volume, then reran the full reusable ./scripts/verify-service-discovery.sh from static baseline through initial file-SD activation and a new clean no-reload dynamic window. The results in docs/evidence/ reflect this second run.
+
+User selected 15 actual terminal evidence regions with ./scripts/capture-terminal-evidence.sh using grim/slurp. Ran sha256sum -c homework/session_15/exercise_04/SHA256SUMS.
+git init -b main
+git config --local user.name <requested identity>
+git config --local user.email <requested email>

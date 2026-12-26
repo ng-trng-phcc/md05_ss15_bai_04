@@ -1,0 +1,43 @@
+services:
+  backend-01:
+    image: node:22-alpine
+    container_name: rikkei-ss15-bai04-backend-01
+    command: ["node", "/app/server.js"]
+    environment:
+      SERVICE_NAME: backend-01
+    volumes:
+      - ./backend:/app:ro
+    networks: [monitoring]
+  backend-02:
+    image: node:22-alpine
+    container_name: rikkei-ss15-bai04-backend-02
+    command: ["node", "/app/server.js"]
+    environment:
+      SERVICE_NAME: backend-02
+    volumes:
+      - ./backend:/app:ro
+    networks: [monitoring]
+  backend-03:
+    image: node:22-alpine
+    container_name: rikkei-ss15-bai04-backend-03
+    command: ["node", "/app/server.js"]
+    environment:
+      SERVICE_NAME: backend-03
+    volumes:
+      - ./backend:/app:ro
+    networks: [monitoring]
+    profiles: [extra]
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    container_name: rikkei-ss15-bai04-prometheus
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.path=/prometheus", "--web.enable-lifecycle"]
+    ports:
+      - "127.0.0.1:${PROMETHEUS_HOST_PORT:-19094}:9090"
+    volumes:
+      - ./prometheus:/etc/prometheus:ro
+      - prometheus-data:/prometheus
+    networks: [monitoring]
+networks:
+  monitoring: {}
+volumes:
+  prometheus-data: {}

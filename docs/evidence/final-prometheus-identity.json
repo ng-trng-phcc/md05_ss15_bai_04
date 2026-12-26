@@ -1,0 +1,11 @@
+{
+  "container_id": "0f37ac7fa356f3cbe486deb83309c238e1e3dcc53f8f1942d485cb99d41878f8",
+  "container_started_at": "2026-12-26T19:45:00.634214985Z",
+  "process_start_time_seconds": 1798314299.98,
+  "reload_timestamp_seconds": 1798314312.684524,
+  "reload_success": 1.0,
+  "config_sha256": "67865035b966abb90437944f7f9d7ac3c18d42d88a91aa29e8a1c9f3562b3a5c",
+  "volume": [
+    "rikkei-ss15-bai04_prometheus-data"
+  ]
+}

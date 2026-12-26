@@ -1,0 +1,46 @@
+[
+  {
+    "discoveredLabels": {
+      "__address__": "backend-01:8080",
+      "__meta_filepath": "/etc/prometheus/targets.json",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "env": "production",
+      "job": "microservices"
+    },
+    "labels": {
+      "__address__": "backend-01:8080",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "env": "production",
+      "instance": "backend-01:8080",
+      "job": "microservices"
+    }
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "backend-02:8080",
+      "__meta_filepath": "/etc/prometheus/targets.json",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "env": "production",
+      "job": "microservices"
+    },
+    "labels": {
+      "__address__": "backend-02:8080",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "env": "production",
+      "instance": "backend-02:8080",
+      "job": "microservices"
+    }
+  }
+]
