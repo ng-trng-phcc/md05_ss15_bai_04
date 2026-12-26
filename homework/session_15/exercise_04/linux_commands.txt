@@ -10,3 +10,15 @@ User selected 15 actual terminal evidence regions with ./scripts/capture-termina
 git init -b main
 git config --local user.name <requested identity>
 git config --local user.email <requested email>
+
+Submission commands (this isolated repository):
+git init -b main
+git config --local user.name <requested identity>
+git config --local user.email <requested email>
+git add .env.example .gitignore README.md backend docker-compose.yml docs homework prometheus scripts
+git commit -m '27-12-26 | md05_ss15_bài_04'
+gh repo create ng-trng-phcc/md05_ss15_bai_04 --public --source=. --remote=origin --push
+git add homework/session_15/exercise_04/linux_commands.txt
+git commit -m '27-12-26 | md05_ss15_bài_04'
+git push origin main
+Release publication uses gh release create ss15-bai-04 with fifteen evidence PNGs, six configuration/script/command files, thirteen runtime-evidence files, five documentation files, and the requested title; temporary release notes are supplied with --notes-file.
